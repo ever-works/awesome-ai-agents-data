@@ -1,0 +1,12 @@
+name: "Orkas"
+description: "Local-first desktop AI workspace that coordinates specialist agents across multi-step projects. A free plan is available."
+source_url: "https://orkas.ai/"
+category: "Open-Source Agents"
+tags:
+  - "ai-powered"
+  - "open-source"
+  - "multi-agent"
+  - "free-plan"
+icon_url: "https://orkas.ai/res/orkas.png"
+markdown: "## Details\n\nOrkas is a macOS and Windows desktop workspace where Commander breaks a goal into tasks, coordinates specialist agents and collects their work for review. A small team can keep campaign sources and requirements in one project, then use research, writing and design agents to prepare a release package. User-configured recurring runs can reuse that project.\n\n- Runs on: macOS and Windows\n- Maker: Orkas\n\n## Pricing\n\nFree desktop plan and MIT-licensed source code. Optional hosted models and services may cost extra.\n\n## Links\n\n- Website: <https://orkas.ai/>\n- Source: <https://github.com/Orkas-AI/Orkas>\n- Pricing: <https://orkas.ai/pricing/>\n"
+updated_at: "2026-12-09 03:27"
