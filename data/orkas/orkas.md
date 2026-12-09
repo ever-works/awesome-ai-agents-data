@@ -11,6 +11,6 @@ Free desktop plan and MIT-licensed source code. Optional hosted models and servi
 
 ## Links
 
-- Website: <https://orkas.ai/agents/commander/?source=gh_everagents>
+- Website: <https://orkas.ai/>
 - Source: <https://github.com/Orkas-AI/Orkas>
 - Pricing: <https://orkas.ai/pricing/>
