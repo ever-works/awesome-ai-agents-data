@@ -1,0 +1,10 @@
+name: "Improvado AI Agent"
+description: "Answers questions about connected marketing data and compares ad spend, conversions, and acquisition costs across channels."
+source_url: "https://improvado.io/products/ai-agent"
+category: "Data & Analytics Agents"
+tags:
+  - "ai-powered"
+  - "enterprise"
+icon_url: "https://improvado.io/favicon.ico"
+markdown: "## Details\n\nImprovado AI Agent answers questions about marketing data that a team has connected to Improvado. An analyst can compare spend, conversions, and acquisition costs across ad channels, then ask what drove the difference over a specific period.\n\n- Runs on: Web app\n- Maker: Improvado\n\n## Links\n\n- Product: <https://improvado.io/products/ai-agent>\n- Pricing: <https://improvado.io/pricing>\n"
+updated_at: "2026-12-11 01:46"
