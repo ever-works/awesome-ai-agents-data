@@ -1,0 +1,11 @@
+name: "Cueston"
+description: "AI agents for SaaS: a sales agent that demos the product to website visitors and qualifies leads, and a product agent that answers how-to questions inside the signed-in app and points at or clicks the right button."
+source_url: "https://cueston.com/"
+category: "Sales Agents"
+tags:
+  - "ai-powered"
+  - "freemium"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/cueston.com.ico"
+markdown: "## Pricing\n\nFreemium. Free plan; paid plans from $39/month billed yearly ($49 monthly); AI sales agent from $299/month. Unlimited team seats on every plan.\n\n## Links\n\n- Website: <https://cueston.com/>\n- Pricing: <https://cueston.com/pricing>\n- Docs: <https://cueston.com/docs>\n"
+updated_at: "2026-12-12 00:00"
