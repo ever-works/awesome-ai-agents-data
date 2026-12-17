@@ -1,0 +1,12 @@
+name: "Orbi"
+description: "File an Issue. Get a release. Orbi turns GitHub Issues into reviewed, merged code and tagged releases: an AI agent writes the code, a separate review verifies it, and Orbi ships."
+source_url: "https://orbi.build/?ref=dir-everworks"
+category: "Coding Agents"
+tags:
+  - "ai-powered"
+  - "open-source"
+  - "self-hosted"
+  - "free-trial"
+icon_url: "https://icons.duckduckgo.com/ip3/orbi.build.ico"
+markdown: "## Details\n\nOrbi turns GitHub Issues into reviewed, merged code and tagged releases: an AI agent writes the code, a separate review verifies it, and Orbi ships. Label an Issue ai-ready and Orbi writes the code in an isolated working copy. A second, independent session reviews the pull request against the Issue's acceptance criteria and fixes what fails. The reviewed code merges once CI passes on the latest base, then Orbi tags the GitHub Release.\n\n- Runs on: Self-hosted engine or hosted Orbi Cloud (GitHub App)\n- Maker: Lawrence Liu\n\n## Pricing\n\nOrbi Cloud: 14-day free trial, no credit card needed. The engine is open source and free to self-host with your own model (any OpenAI-compatible API or a local model).\n\n## Links\n\n- Website: <https://orbi.build/?ref=dir-everworks>\n- Repository: <https://github.com/orbi-build/orbi>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-17 08:35"
