@@ -1,0 +1,11 @@
+name: "TulipFarm"
+description: "Open-source, self-hostable workspace where agents run a team's business operations on shared records, docs and workflows, with human approval for actions that matter."
+source_url: "https://tulipfarm.ai/"
+category: "Open-Source Agents"
+tags:
+  - "ai-powered"
+  - "open-source"
+  - "self-hosted"
+icon_url: "https://icons.duckduckgo.com/ip3/tulipfarm.ai.ico"
+markdown: "## Details\n\n- Runs on: Web app, self-hosted\n- Maker: TulipFarm\n- License: AGPL-3.0\n\n## Pricing\n\nFree to self-host. Cloud is in research preview with $50 in free credits, no card required.\n\n## Links\n\n- Website: <https://tulipfarm.ai/>\n- Source: <https://github.com/TulipFarm/tulipfarm>\n- Docs: <https://tulipfarm.ai/docs/>\n"
+updated_at: "2026-12-14 23:26"
