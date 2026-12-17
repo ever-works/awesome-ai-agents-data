@@ -1,16 +1,13 @@
 ## Details
 
-SpokesX is a web-based AI video creation and marketing workspace with a built-in **SpokesX Agent** that assists founders, lean marketing teams, and agencies with campaign planning, short-form spoken scriptwriting, and video design inside Marketing Studio.
+SpokesX is a web workspace for AI marketing videos. Its built-in SpokesX Agent helps plan campaigns, write short spoken scripts and design videos in Marketing Studio. Teams keep a profile and approved product visuals for each brand, cast reusable AI actors with consistent faces and voices, and make spokesperson videos from a script, or clips and images from a prompt, with models such as Seedance, Veo and Nano Banana 2. Each generation shows its credit cost before it runs. Videos are reviewed for subtitles, product claims, usage rights and AI disclosures, then downloaded as MP4 files; publishing to TikTok, YouTube and Instagram is in limited testing.
 
-- **Brand Spaces & Reusable AIGC Actors**: Maintain isolated Brand spaces with human-reviewed Brand profiles, store approved product visuals in Assets, and cast reusable AIGC actors with consistent faces, appearances, and voices across campaigns.
-- **Agent-Assisted Dual Creation Modes**: Plan and generate actor-led Spokesperson videos from spoken scripts or prompt-based AI creation B-roll and images using models including Seedance, Veo, and Nano Banana 2, with exact upfront credit quotes before generation.
-- **Mandatory Human Review & Local MP4 Export**: Review full playback, subtitles, factual product claims, usage rights, and platform AI/commercial disclosures before downloading clean local MP4 files (no connected social account required; optional TikTok, YouTube, and Instagram publishing workflows are currently in limited testing).
-- **Runs on**: Web browser
-- **Pricing**: Paid plans from $49/month (Starter 10,000 credits/mo; Pro $99/mo; Scale $249–$1,499/mo; no free video generation tier), plus [4 free no-login browser planning & cost tools](https://www.spokesx.com/tools)
+- Runs on: Web browser
+- Pricing: Paid plans only, from $49/mo (Starter, 10,000 credits); Pro $99/mo; Scale $249 to $1,499/mo. Four free planning and cost tools work without an account.
 
 ## Links
 
 - Website: <https://www.spokesx.com/>
 - Pricing: <https://www.spokesx.com/pricing>
-- Free AI Video Planning & Cost Calculators: <https://www.spokesx.com/tools>
+- Free tools: <https://www.spokesx.com/tools>
 - Documentation: <https://www.spokesx.com/docs>
