@@ -1,0 +1,10 @@
+name: "FirstSales"
+description: "AI SDR agents for cold email: they find and verify leads, draft a personal email for each prospect for review, then send and follow up."
+source_url: "https://firstsales.io/"
+category: "Sales Agents"
+tags:
+  - "ai-powered"
+  - "paid"
+icon_url: "https://icons.duckduckgo.com/ip3/firstsales.io.ico"
+markdown: "## Details\n\n- Runs on: Web app, CLI, MCP\n- Maker: FirstSales\n\n## Links\n\n- Website: <https://firstsales.io/>\n- Pricing: <https://firstsales.io/pricing>\n"
+updated_at: "2026-12-19 01:00"
