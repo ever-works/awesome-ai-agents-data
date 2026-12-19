@@ -13,6 +13,6 @@ A new account gets $1 of free usage. After that, runs are paid from prepaid cred
 
 ## Links
 
-- Website: <https://getrush.ai/>
-- MCP server docs: <https://getrush.ai/docs/concepts/mcp-server/>
+- Website: <https://getrush.ai/?utm_source=everworks-ai-agents>
+- MCP server docs: <https://getrush.ai/docs/concepts/mcp-server/?utm_source=everworks-ai-agents>
 - Client plugins (Claude Code, Codex, Cursor and others): <https://github.com/phnx-labs/rush-mcp>
