@@ -1,10 +1,10 @@
 name: "Autotouch AI"
-description: "Sales engagement platform where AI agents research prospects, find work emails and mobile numbers, and draft outreach. Sequences combine email, calls and LinkedIn, and the user chooses which steps send on their own and which wait for approval."
+description: "AI-first B2B sales engagement platform with Research Tables, 5-provider verified email and mobile waterfall enrichment, multichannel sequences (email, LinkedIn, 6-line parallel and power dialer) with human-in-the-loop approval before outreach goes out, Unified Inbox, 2-way Attio and HubSpot sync, and a hosted MCP server."
 source_url: "https://www.autotouch.ai/"
 category: "Sales Agents"
 tags:
   - "ai-powered"
+  - "free-trial"
   - "paid"
 icon_url: "https://icons.duckduckgo.com/ip3/autotouch.ai.ico"
-markdown: "## Pricing\n\nPaid, with 50 free credits to try it and an interactive demo. Starter is $299 a month (1 seat, 5,000 credits), Growth starts at $599 a month (2 seats, 12,000 credits), and Enterprise is custom. The Attio and HubSpot integrations are an add-on on Growth and included in Enterprise.\n\n## Links\n\n- Website: <https://www.autotouch.ai/>\n- Pricing: <https://www.autotouch.ai/pricing>\n- Documentation: <https://www.autotouch.ai/docs>\n- MCP server documentation: <https://github.com/Autotouch-AI/autotouch-mcp>\n"
-updated_at: "2026-12-24 08:50"
+markdown: "## Pricing\n\nPaid plans with 50 free trial credits and an interactive demo (no credit card required). Starter is $299/mo (1 seat, no seat minimum, 5,000 credits), Growth starts at $599/mo (2 seats, 12,000 credits), and Enterprise is custom.\n\n## Links\n\n- Website: <https://www.autotouch.ai/>\n- Documentation: <https://www.autotouch.ai/docs>\n- Parallel Dialer: <https://www.autotouch.ai/product/parallel-dialer>\n- GitHub & MCP Server: <https://github.com/Autotouch-AI/autotouch-mcp>\n"
