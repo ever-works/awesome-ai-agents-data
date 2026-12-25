@@ -7,4 +7,5 @@ Paid, with 50 free credits to try it and an interactive demo. Starter is $299 a 
 - Website: <https://www.autotouch.ai/>
 - Pricing: <https://www.autotouch.ai/pricing>
 - Documentation: <https://www.autotouch.ai/docs>
+- Parallel dialer: <https://www.autotouch.ai/product/parallel-dialer>
 - MCP server documentation: <https://github.com/Autotouch-AI/autotouch-mcp>
