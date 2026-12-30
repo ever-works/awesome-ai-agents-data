@@ -1,5 +1,5 @@
 name: "Manor AI"
-description: "Source-available AI agent workspaces for businesses. Agents work on the team's documents, tasks and tools, with human approval gates for actions on outside systems. Runs on Manor Cloud or self-hosted with Docker Compose."
+description: "AI agent workspaces for businesses. Agents work on the team's documents, tasks and tools, with human approval gates for actions on outside systems. Runs on Manor Cloud or self-hosted with Docker Compose."
 source_url: "https://github.com/manor-os/manor-ai"
 category: "Workflow & Operations Agents"
 tags:
@@ -15,10 +15,6 @@ markdown: |-
   ## Deployment
 
   Use the hosted Manor Cloud, or run it yourself with Docker Compose.
-
-  ## License
-
-  Source-available under the Sustainable Use License 1.0, which allows internal business, non-commercial and personal use. It is not an open-source license.
 
   ## Links
 
