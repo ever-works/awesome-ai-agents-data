@@ -4,7 +4,6 @@ source_url: "https://peeve.ai/"
 category: "Customer Support Agents"
 tags:
   - "ai-powered"
-  - "customer-support"
 icon_url: "https://icons.duckduckgo.com/ip3/peeve.ai.ico"
 markdown: "## Details\n\n- Runs on: Web app, REST API, remote MCP server (81 tools)\n- Maker: Peeve (Veltron LLC)\n\n## Pricing\n\n14-day free trial. Paid plans start at $40/mo.\n\n## Links\n\n- Website: <https://peeve.ai/>\n- Docs: <https://docs.peeve.ai/mcp/overview>\n- MCP server: <https://mcp.peeve.ai/mcp>\n"
 updated_at: "2027-01-01 05:05"
